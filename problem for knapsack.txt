@@ -1,0 +1,11 @@
+sZiMRQn0SsC7eNFqzDse0g
+bin/kafka-storage.sh format -t sZiMRQn0SsC7eNFqzDse0g -c config/server.properties
+
+
+{
+    "name": "Yugank Sriwastav",
+    "age": 22,
+    "password":"yugank@123",
+    "gmail":"yuganksriwastav@gmail.com",
+    "phNo": "7052760717"
+}
