@@ -1,5 +1,8 @@
 package stream;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class IntermediateQuestions {
     /*
     nums mein se sirf even numbers nikaalo.
@@ -12,4 +15,28 @@ public class IntermediateQuestions {
     Salary 40000 se zyada wale employees ke naam print karo (aapka original question).
 
      */
+
+    // Problem no 1 of find the even number from list
+    public static void main(String[] args) {
+        List<Integer> numbers = new ArrayList<>();
+        numbers.add(5);
+        numbers.add(5);
+        numbers.add(12);
+        numbers.add(8);
+        numbers.add(20);
+        numbers.add(3);
+        numbers.add(15);
+        numbers.add(7);
+        numbers.add(30);
+        numbers.add(1);
+        numbers.add(25);
+
+        List<Integer> result = numbers.stream().filter(number -> number % 2 == 0).toList();
+        for (int i = 0; i < result.size(); i++) {
+            System.out.println(result.get(i));
+        }
+
+    }
+
+
 }
