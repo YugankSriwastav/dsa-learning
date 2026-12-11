@@ -31,7 +31,8 @@ public class IntermediateQuestions {
         numbers.add(1);
         numbers.add(25);
 
-        List<Integer> result = numbers.stream().filter(number -> number % 2 == 0).toList();
+//        List<Integer> result = numbers.stream().filter(number -> number % 2 == 0).toList();
+        List<Integer> result = numbers.stream().map(n -> n * 2).toList();
         for (int i = 0; i < result.size(); i++) {
             System.out.println(result.get(i));
         }
