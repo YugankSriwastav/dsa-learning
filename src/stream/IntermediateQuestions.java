@@ -33,8 +33,10 @@ public class IntermediateQuestions {
 
 //        List<Integer> result = numbers.stream().filter(number -> number % 2 == 0).toList();
         List<Integer> result = numbers.stream().map(n -> n * 2).toList();
-        for (int i = 0; i < result.size(); i++) {
-            System.out.println(result.get(i));
+        List<String> names = new ArrayList<>(List.of("Yugank", "Nayna", "Kavya", "Riddhi", "Aman", "Rohit"));
+        List<String> upperName = names.stream().map(String::toUpperCase).toList();
+        for (int i = 0; i < upperName.size(); i++) {
+            System.out.println(upperName.get(i));
         }
 
     }
