@@ -31,15 +31,31 @@ public class IntermediateQuestions {
         numbers.add(1);
         numbers.add(25);
 
-//        List<Integer> result = numbers.stream().filter(number -> number % 2 == 0).toList();
-        List<Integer> result = numbers.stream().map(n -> n * 2).toList();
         List<String> names = new ArrayList<>(List.of("Yugank", "Nayna", "Kavya", "Riddhi", "Aman", "Rohit"));
+
+        List<Integer> result1  = numbers.stream().filter(number -> number % 2 == 0).toList();
+        List<Integer> result = numbers.stream().map(n -> n * 2).toList();
         List<String> upperName = names.stream().map(String::toUpperCase).toList();
+        List<Integer> sum = numbers.stream().map(n -> n += 2).toList();
+
         for (int i = 0; i < upperName.size(); i++) {
             System.out.println(upperName.get(i));
         }
+        System.out.println("Sum Result");
+        for (int i = 0; i < sum.size(); i++) {
+            System.out.println(sum.get(i));
+        }
+
+        // find the sum
+
+       /// find the sum of even number
+        int evenSum = numbers.stream().
+                     filter(even -> even % 2 == 0)
+                    .reduce(0, (a, b) -> a + b);
+        System.out.println(STR."Sum of even numbers : \{evenSum}");
 
     }
 
+    // dupliacte
 
 }
