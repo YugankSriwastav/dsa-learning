@@ -59,6 +59,10 @@ public class MedianOfSortedArray {
 
     }
 
+//    public int optimal(int [] firstArray, int [] secondArray){
+//
+//    }
+
     public static void main(String[] args) {
         int [] firstArray = {1,2};
         int [] secondArray = {3,4};
