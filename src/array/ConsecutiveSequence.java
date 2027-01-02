@@ -9,7 +9,7 @@ public class ConsecutiveSequence {
         for (int i = 1; i < array.length; i++) {
             if(array[i] == array[i - 1] + 1) count ++;
             // lekin agar aisa ho ki next value eske badi nahi ho to
-            else if (array[i] != array[i - 1] + 1) count = 1;
+            else if (array[i] != array[i - 1]) count = 1;
 
             longest = Math.max(longest, count);
         }
@@ -17,7 +17,7 @@ public class ConsecutiveSequence {
     }
 
     public static void main(String[] args) {
-        int [] array = {102,100,1,101,3,2,1,103,104,1};
+        int [] array = {1,0,1,2};
         System.out.print(ConsecutiveSequence.bruteForce(array));
     }
 }
